@@ -1,0 +1,12 @@
+{
+  "scripts": {
+    "start": "npm start --prefix server",
+    "dev": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.0",
+    "bootstrap": "^5.3.8",
+    "tailwindcss": "^4.3.0"
+  }
+}
